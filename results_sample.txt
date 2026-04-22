@@ -1,0 +1,11 @@
+===== RESULT =====
+Name    Avg     Grade   Comment
+sumit   85.0    B       Very Good!
+aditya  67.0    D       Need Improvement
+arya    91.3    A       Excellent!
+robin   69.0    D       Need Improvement
+
+===== STATISTICS =====
+Class Avg: 78.08333333333333
+Highest: 91.33333333333333
+Lowest: 67.0
