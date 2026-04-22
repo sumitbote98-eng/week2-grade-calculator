@@ -49,3 +49,7 @@ cd week2-grade-calculator
 
 # Run program
 python grade_calculator.py
+
+
+## 📸 Screenshot
+![Output Screenshot](week2.png)
